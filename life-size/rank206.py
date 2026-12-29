@@ -1,0 +1,1 @@
+(A:=np.array,z:=A([(lambda a:[((a[i:]-a[:-i])**2).mean()for i in range(2,20)])(A([[l[30:38],l[38:46],l[46:54]]for l in p.splitlines()if l[13:15]=='CA'],'f'))for p in x]),abs(z[1:]-z[0]).sum(1).argsort())[2]

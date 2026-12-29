@@ -1,0 +1,7 @@
+*.py text eol=lf
+*.pyz binary
+*.bin binary
+*.gz binary
+*.mp4 binary
+*.gif binary
+demo/* -text

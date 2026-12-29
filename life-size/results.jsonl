@@ -1,0 +1,3 @@
+{"sizes": [206, 3772], "sha256": ["cd3d6d29e56f2e0986396d9ad4ca2a908d7e54d6956002408807409e763f959f", "f4920b4d67a26e8b5d99587da4000182db89c742d71b27bcf0a1bd84c9b7f231"]}
+{"targets": 30, "scores_matched": 900, "queries": 30, "tiny_top1": 5, "tiny_in_first_5": 14, "tiny_median": 6.0, "length_top1": 3, "tied_queries": 1, "best_hit_ranks": [3, 2, 1, 1, 6, 11, 3, 5, 4, 2, 10, 16, 14, 5, 15, 7, 1, 1, 16, 20, 1, 8, 12, 20, 6, 3, 4, 7, 9, 10]}
+{"targets": 284, "scores_matched": 8520, "queries": 30, "tiny_top1": 2, "tiny_in_first_5": 5, "tiny_median": 41.5, "length_top1": 1, "tied_queries": 0, "best_hit_ranks": [212, 5, 205, 208, 85, 38, 2, 45, 9, 70, 85, 30, 271, 13, 246, 9, 55, 1, 63, 35, 30, 56, 56, 1, 17, 6, 2, 107, 68, 32]}

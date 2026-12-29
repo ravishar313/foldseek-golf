@@ -1,0 +1,45 @@
+{
+  "examples": {
+    "queries": 30,
+    "pairs": 8520,
+    "raw_differences": 0,
+    "examples": [],
+    "default_hit": 30,
+    "same_first": 18,
+    "in_top5": 25,
+    "same_top5": 99
+  },
+  "scop": {
+    "queries": 284,
+    "pairs": 80656,
+    "raw_differences": 0,
+    "examples": [],
+    "default_hit": 279,
+    "same_first": 222,
+    "in_top5": 271,
+    "same_top5": 1027
+  },
+  "labels": {
+    "mapped": 253,
+    "eligible": 178,
+    "superfamilies": 63,
+    "top1": [
+      149,
+      152,
+      26
+    ],
+    "top5": [
+      164,
+      164,
+      62
+    ],
+    "both": 147,
+    "ours_only": 2,
+    "default_only": 5,
+    "no_default": 1,
+    "paired_pp_interval": [
+      -5.33,
+      1.2
+    ]
+  }
+}

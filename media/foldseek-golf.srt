@@ -1,0 +1,43 @@
+1
+00:00:00,467 --> 00:00:03,200
+We packed the core of Foldseek
+into under three kilobytes.
+
+2
+00:00:03,500 --> 00:00:07,600
+These two spots are far apart along
+the chain. Folding brings them close.
+
+3
+00:00:07,900 --> 00:00:10,767
+A tiny neural network turns
+that geometry into a letter.
+
+4
+00:00:11,067 --> 00:00:14,100
+We align the letters and the amino acids
+to find similar shapes.
+
+5
+00:00:14,400 --> 00:00:16,333
+Here’s the best match out of 29.
+
+6
+00:00:16,633 --> 00:00:20,033
+Foldseek’s full Mac download is
+over 6,000 times as large.
+
+7
+00:00:20,333 --> 00:00:23,567
+Including startup, our code
+finished first on 30 files.
+
+8
+00:00:23,867 --> 00:00:26,600
+At 284 files, Foldseek won.
+
+9
+00:00:26,900 --> 00:00:30,267
+Both found a relative in the top five,
+92% of the time.
+
